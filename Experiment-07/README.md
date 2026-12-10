@@ -18,14 +18,6 @@ Create a smooth transition between circular and noncircular sections.
 
 *Suggested procedure; exact feature history not supplied.*
 
-## Output Screenshot
-
-Deepak’s actual screenshot is pending.
-
-**Reference only — Dhiren’s previous output, not Deepak’s result:**
-
-![Reference screenshot](https://raw.githubusercontent.com/gdhiren102-ai/Advanced-Solid-Surface-Design-and-Simulation/main/Experiment-05/WhatsApp%20Image%202026-12-08%20at%203.34.18%20PM%20%286%29.jpeg)
-
 ## Result
 
 Expected: a blended transition between sections. Deepak’s output is not verified.
