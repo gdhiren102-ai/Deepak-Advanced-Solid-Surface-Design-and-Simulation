@@ -2,7 +2,7 @@
 
 Deepak — laboratory documentation
 
-Experiment numbering is provisional. Reference screenshots are labelled; they are not evidence of Deepak’s own results. CAD previews and original CAD files are in the offline package and await upload.
+Experiment numbering is provisional. Reference screenshots are labelled; they are not evidence of Deepak’s own results. Seven STEP models have been uploaded in Experiments 01–07. Rendered CAD previews and the three PLMBriefcase files remain pending.
 
 ## Experiment index
 

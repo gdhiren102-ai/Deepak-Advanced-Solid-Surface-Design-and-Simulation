@@ -32,4 +32,4 @@ The supplied STEP preview displays a raised bracket with a central hole and moun
 
 ## CAD / Simulation File
 
-The matching CAD file is included in the offline package; GitHub upload is pending.
+[Download STEP model](./212224080012_E1%20TEST%20A.1.stp)

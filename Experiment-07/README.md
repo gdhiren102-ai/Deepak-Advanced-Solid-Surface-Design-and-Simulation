@@ -32,4 +32,6 @@ Expected: a blended transition between sections. Deepak’s output is not verifi
 
 ## CAD / Simulation File
 
-No matching verified CAD file assigned.
+[Download STEP model](./212224080012_dryer%20A.1.stp)
+
+The supplied dryer model is assigned to Experiment 07 provisionally; confirm the official experiment title and matching output.

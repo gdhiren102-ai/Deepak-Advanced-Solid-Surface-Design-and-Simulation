@@ -32,4 +32,4 @@ The supplied STEP preview displays a circular dish surface with a central hub; i
 
 ## CAD / Simulation File
 
-The matching CAD file is included in the offline package; GitHub upload is pending.
+[Download STEP model](./212224080012_GENERATIVE%20SURFACE%20A.1.stp)

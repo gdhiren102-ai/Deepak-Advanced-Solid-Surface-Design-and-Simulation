@@ -32,4 +32,4 @@ The supplied STEP preview displays a roller with stepped projecting ends.
 
 ## CAD / Simulation File
 
-The matching CAD file is included in the offline package; GitHub upload is pending.
+[Download STEP model](./212224080012_E3%20A.1.stp)

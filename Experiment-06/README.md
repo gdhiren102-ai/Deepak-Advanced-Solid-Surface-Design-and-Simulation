@@ -32,4 +32,4 @@ The supplied STEP preview displays a multi-component mechanical frame assembly.
 
 ## CAD / Simulation File
 
-The matching CAD file is included in the offline package; GitHub upload is pending.
+[Download STEP model](./212224080012_E5_Assembly%20A.1.stp)

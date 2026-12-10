@@ -32,4 +32,4 @@ The supplied STEP preview displays a frame and curved internal geometry.
 
 ## CAD / Simulation File
 
-The matching CAD file is included in the offline package; GitHub upload is pending.
+[Download STEP model](./212224080012_E2_B%20A.1.stp)
